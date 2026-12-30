@@ -5,6 +5,7 @@ import connectDB from "./config/db.js";
 
 dotenv.config();
 
+//instance of an express
 const app = express();
 
 app.use(cors());
